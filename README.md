@@ -1,3 +1,13 @@
+## HEDIS Measure Context
+
+Glycemic Status Assessment for Patients With Diabetes (GSD) is an NCQA
+HEDIS measure. CMS uses this measure in the Medicaid Adult Core Set as
+GSD-AD and reports results by age group. This project uses published
+state-level rates for adults aged 18–64 and calculates a benchmark
+median across 38 states, including New York.
+
+[CMS Adult Core Set technical specifications for GSD-AD](https://www.medicaid.gov/sites/default/files/2025-03/medicaid-adult-core-set-manual.pdf#page=108)
+
 # Medicaid GSD-AD Analysis: New York vs. State Medians
 
 ## Project Objective

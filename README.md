@@ -20,6 +20,8 @@ median across 38 states, including New York.
 
 [CMS Adult Core Set technical specifications for GSD-AD](https://www.medicaid.gov/sites/default/files/2025-03/medicaid-adult-core-set-manual.pdf#page=108)
 
+**Related project:** [HEDIS GSD Measure Calculation in SAS](https://github.com/thuantran14223-maker/hedis-gsd-sas-simulation) demonstrates how to build the eligible denominator, select each member's latest HbA1c result, and calculate numerator counts and rates using synthetic member-level data.
+
 ## Data Source
 
 The analysis uses publicly reported state-level performance rates from the
